@@ -1,11 +1,11 @@
-# Divi Semantic Fix
+# Divi Zoom Fix
 
-Adds `role="main"` to Divi's `<div id="main-content">` element to improve accessibility.  
-This ensures the main content landmark is recognized by screen readers and accessibility tools.
+Enables pinch-to-zoom on Divi sites by overriding the parent theme's viewport meta.  
+Fixes the default behavior where zooming is disabled on mobile devices.
 
 ## Installation
 
-1. Upload `divi-semantic-fix.php` to `/wp-content/plugins/`.
+1. Upload `divi-zoom-fix.php` to `/wp-content/plugins/`.
 2. Activate the plugin via the WordPress admin dashboard.
 3. Works automatically — no settings required.
 
